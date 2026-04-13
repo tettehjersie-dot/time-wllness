@@ -1,0 +1,1 @@
+ C:\\Users\\chefcarthy\\time_wellness\\build\\web\\_redirects:  C:\\Users\\chefcarthy\\time_wellness\\web\\index.html C:\\Users\\chefcarthy\\time_wellness\\web\\_redirects

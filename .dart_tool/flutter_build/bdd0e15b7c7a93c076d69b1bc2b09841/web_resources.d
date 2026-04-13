@@ -1,0 +1,1 @@
+ C:\\Users\\DELL\ USER\\OneDrive\\Documents\\Desktop\\Awura\\time_wellness\\build\\web\\_redirects:  C:\\Users\\DELL\ USER\\OneDrive\\Documents\\Desktop\\Awura\\time_wellness\\web\\index.html C:\\Users\\DELL\ USER\\OneDrive\\Documents\\Desktop\\Awura\\time_wellness\\web\\_redirects
